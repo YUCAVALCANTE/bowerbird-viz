@@ -1,0 +1,572 @@
+{
+ "slug": "bowerbird-viz",
+ "nome": "Bowerbird.viz",
+ "base": "Bowerbird",
+ "sufixo": ".viz",
+ "slogan": "See it. Show it. Mean it.",
+ "num": 38,
+ "linha": "Code Fauna Studio",
+ "versao_css": 1,
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f3ece0"
+ },
+ "fontes": {
+  "google": "family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=JetBrains+Mono:wght@400;600"
+ },
+ "seo": {
+  "titulo": {
+   "pt": "Curso de visualização de dados grátis, sem programação · Bowerbird.viz",
+   "en": "Free data visualization course, no coding · Bowerbird.viz"
+  },
+  "desc": {
+   "pt": "Curso grátis de visualização de dados sem programar, jogando: 10 mundos sobre a pergunta certa, medidas, percepção, codificação visual, rascunhos, hierarquia, gráficos enganosos e como consertá-los. Em breve, em português e inglês.",
+   "en": "Free data visualization course with no coding, played as a game: 10 worlds on the right question, measures, perception, visual encoding, sketches, hierarchy, misleading charts and how to fix them. Coming soon, in Portuguese and English."
+  },
+  "ensina": [
+   "visualização de dados",
+   "gráficos",
+   "storytelling com dados",
+   "percepção visual",
+   "gráficos enganosos",
+   "comunicação de dados",
+   "incerteza"
+  ]
+ },
+ "hero": {
+  "kicker": {
+   "pt": "Visualização de dados, sem programação",
+   "en": "Data visualization, no coding"
+  },
+  "lead": {
+   "pt": "Você é a curadora de uma exposição. Cada visitante traz uma pergunta, e você arruma objetos de verdade na mesa (botões, laranjas, barbante, fichas) até virarem uma visualização honesta. Se a peça levar alguém à conclusão errada, você redesenha.",
+   "en": "You are the curator of an exhibition. Each visitor brings a question, and you arrange real objects on the table (buttons, oranges, string, tokens) until they become an honest visualization. If the piece leads someone to the wrong conclusion, you redesign it."
+  }
+ },
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "Leitura do visitante · simulada",
+   "en": "Visitor reading · simulated"
+  },
+  "linhas": [
+   {
+    "t": "v1",
+    "rotulo": "ALERTA",
+    "nivel": "alerta",
+    "pt": "eixo cortado: +3% parece o dobro",
+    "en": "truncated axis: +3% looks double"
+   },
+   {
+    "t": "v1",
+    "rotulo": "ALERTA",
+    "nivel": "alerta",
+    "pt": "só os 3 meses bons do ano",
+    "en": "only the year's 3 good months"
+   },
+   {
+    "t": "v2",
+    "rotulo": "OK",
+    "nivel": "ok",
+    "pt": "período completo e base indicada",
+    "en": "full period, baseline stated"
+   },
+   {
+    "t": "v2",
+    "rotulo": "OK",
+    "nivel": "ok",
+    "pt": "título do tamanho da evidência",
+    "en": "title as big as the evidence"
+   },
+   {
+    "t": "v2",
+    "rotulo": "OK",
+    "nivel": "ok",
+    "pt": "visitante entendeu certo",
+    "en": "visitor read it right"
+   }
+  ]
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Bowerbird.viz não é curso de ferramenta nem de tipos de gráfico: ensina o raciocínio de montar uma visualização. Começa pela pergunta, escolhe a medida, codifica com cuidado e desconfia do próprio gráfico antes de mostrar.",
+   "en": "Bowerbird.viz is not a tool course or a chart-type catalogue: it teaches the reasoning behind a visualization. It starts from the question, picks the measure, encodes carefully and doubts its own chart before showing it."
+  },
+  "publico": {
+   "pt": "Qualquer pessoa que precisa ler ou mostrar dados: analistas, gestores, designers, estudantes e o público em geral. Não precisa programar; um teste curto de proporções e médias indica o Finch.stat se precisar.",
+   "en": "Anyone who needs to read or show data: analysts, managers, designers, students and the general public. No coding needed; a short test on proportions and averages points to Finch.stat if needed."
+  },
+  "lugar": {
+   "pt": "Code Fauna Studio, experiência especial sem programação. Combina com Finch.stat, Owl.bi, Morpho.ux e Squirrel.sheet.",
+   "en": "Code Fauna Studio, a special no-code experience. Pairs with Finch.stat, Owl.bi, Morpho.ux and Squirrel.sheet."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "Quatro atos, da pergunta à exposição",
+   "en": "Four acts, from the question to the exhibition"
+  },
+  "texto": {
+   "pt": "Uma galeria de dez salas. Cada visitante atendido acende uma sala; leitura errada vira rascunho para refazer. Dá para rever qualquer missão.",
+   "en": "A gallery of ten rooms. Each visitor served lights up a room; a wrong reading becomes a draft to redo. You can revisit any mission."
+  }
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Perguntar",
+    "en": "Ask"
+   },
+   "desc": {
+    "pt": "A pergunta certa e a medida certa, antes de qualquer desenho.",
+    "en": "The right question and the right measure, before any drawing."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Ver",
+    "en": "See"
+   },
+   "desc": {
+    "pt": "Como o olho lê posição, tamanho e cor, e como traduzir dados em objetos.",
+    "en": "How the eye reads position, size and colour, and how to turn data into objects."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Lapidar",
+    "en": "Refine"
+   },
+   "desc": {
+    "pt": "Formas incomuns, hierarquia, destaque e limpeza.",
+    "en": "Unusual forms, hierarchy, emphasis and cleanup."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Ser honesto",
+    "en": "Be honest"
+   },
+   "desc": {
+    "pt": "Reconhecer o gráfico que engana, consertá-lo e montar a exposição.",
+    "en": "Spot the misleading chart, fix it and build the exhibition."
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Question",
+   "ato": 1,
+   "icone": "lampada",
+   "comp": {
+    "pt": "Pergunta, público, ação e contexto",
+    "en": "Question, audience, action and context"
+   },
+   "missao": {
+    "pt": "Escolher a pergunta certa para uma coleção de dados.",
+    "en": "Choose the right question for a data collection."
+   },
+   "sabe": {
+    "pt": "Propor um gráfico que serve a uma decisão, não só mostra números.",
+    "en": "Propose a chart that serves a decision, not just shows numbers."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Evidence",
+   "ato": 1,
+   "icone": "balanca",
+   "comp": {
+    "pt": "Média e mediana, total e proporção, denominador e ausência",
+    "en": "Mean and median, totals and proportions, denominators and missing data"
+   },
+   "missao": {
+    "pt": "Comparar vendas de lojas de tamanhos diferentes.",
+    "en": "Compare sales of shops of different sizes."
+   },
+   "sabe": {
+    "pt": "Escolher medida e recorte e dizer o que ficou de fora.",
+    "en": "Pick the measure and slice and say what was left out."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Eye",
+   "ato": 2,
+   "icone": "olho",
+   "comp": {
+    "pt": "Percepção: posição, comprimento, área, cor e saliência",
+    "en": "Perception: position, length, area, colour and salience"
+   },
+   "missao": {
+    "pt": "Testar por que objetos maiores parecem mais importantes do que são.",
+    "en": "Test why bigger objects look more important than they are."
+   },
+   "sabe": {
+    "pt": "Usar a codificação que tem a precisão que a pergunta pede.",
+    "en": "Use the encoding with the precision the question needs."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Translate",
+   "ato": 2,
+   "icone": "pincel",
+   "comp": {
+    "pt": "Mapear valores em posição, tamanho, cor e forma",
+    "en": "Mapping values to position, size, colour and shape"
+   },
+   "missao": {
+    "pt": "Montar uma visualização com botões e barbante, sem menu pronto.",
+    "en": "Build a visualization with buttons and string, no ready-made menu."
+   },
+   "sabe": {
+    "pt": "Deixar clara a relação entre o dado e o atributo visual.",
+    "en": "Make the link between data and visual attribute clear."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Sketch",
+   "ato": 2,
+   "icone": "camadas",
+   "comp": {
+    "pt": "Explorar e comparar cinco representações",
+    "en": "Exploring and comparing five representations"
+   },
+   "missao": {
+    "pt": "Montar alternativas para os mesmos dados e escolher pelo objetivo.",
+    "en": "Build alternatives for the same data and choose by goal."
+   },
+   "sabe": {
+    "pt": "Justificar a escolha comparando legibilidade e propósito.",
+    "en": "Justify the choice by comparing legibility and purpose."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Beyond",
+   "ato": 3,
+   "icone": "estrela-esquema",
+   "comp": {
+    "pt": "Visualizações incomuns e contexto histórico",
+    "en": "Unusual visualizations and historical context"
+   },
+   "missao": {
+    "pt": "Analisar diagramas históricos e redesenhar um caso próprio.",
+    "en": "Analyse historical diagrams and redesign a case of your own."
+   },
+   "sabe": {
+    "pt": "Ligar a forma à pergunta e evitar complexidade gratuita.",
+    "en": "Tie form to question and avoid needless complexity."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Focus",
+   "ato": 3,
+   "icone": "alvo",
+   "comp": {
+    "pt": "Hierarquia, destaque, título, cor e limpeza",
+    "en": "Hierarchy, emphasis, title, colour and cleanup"
+   },
+   "missao": {
+    "pt": "Reorganizar um gráfico cheio de elementos repetidos.",
+    "en": "Reorganize a chart full of redundant elements."
+   },
+   "sabe": {
+    "pt": "Destacar de propósito, com mensagem e escalas transparentes.",
+    "en": "Emphasize on purpose, with a transparent message and scales."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Lie",
+   "ato": 4,
+   "icone": "mascara",
+   "comp": {
+    "pt": "Distorções de eixo, recorte, escala e agregação",
+    "en": "Distortions of axes, slicing, scale and aggregation"
+   },
+   "missao": {
+    "pt": "Examinar versões enviesadas num laboratório fechado e apontar o truque.",
+    "en": "Examine biased versions in a closed lab and point out the trick."
+   },
+   "sabe": {
+    "pt": "Detectar o efeito enganoso e explicar por que está errado.",
+    "en": "Spot the misleading effect and explain why it's wrong."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Truth",
+   "ato": 4,
+   "icone": "escudo-ok",
+   "comp": {
+    "pt": "Correção, incerteza, limites e o que falta",
+    "en": "Correction, uncertainty, limits and what's missing"
+   },
+   "missao": {
+    "pt": "Reconstruir o gráfico enganoso e explicar a diferença ao visitante.",
+    "en": "Rebuild the misleading chart and explain the difference to the visitor."
+   },
+   "sabe": {
+    "pt": "Corrigir com transparência e deixar a incerteza à vista.",
+    "en": "Correct transparently and keep uncertainty visible."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Exhibit",
+   "ato": 4,
+   "icone": "painel",
+   "comp": {
+    "pt": "Projeto final de visualização e defesa",
+    "en": "Final visualization project and defence"
+   },
+   "missao": {
+    "pt": "Preparar uma exposição sobre uma pergunta com dados licenciados ou sintéticos.",
+    "en": "Prepare an exhibition on one question with licensed or synthetic data."
+   },
+   "sabe": {
+    "pt": "Entregar visualização, rascunhos, fonte, justificativa e crítica.",
+    "en": "Deliver the visualization, drafts, source, rationale and critique."
+   }
+  }
+ ],
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Perguntar",
+    "en": "Ask"
+   },
+   "desc": {
+    "pt": "Ver denominador, período, medida e dados faltantes.",
+    "en": "Check denominator, period, measure and missing data."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Montar",
+    "en": "Build"
+   },
+   "desc": {
+    "pt": "Escolher a codificação e arrumar os objetos na mesa.",
+    "en": "Choose the encoding and arrange the objects on the table."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Observar",
+    "en": "Observe"
+   },
+   "desc": {
+    "pt": "Ver como o visitante lê e comparar com os dados.",
+    "en": "See how the visitor reads it and compare with the data."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Ajustar",
+    "en": "Adjust"
+   },
+   "desc": {
+    "pt": "Escala, títulos, rótulos, hierarquia e incerteza.",
+    "en": "Scale, titles, labels, hierarchy and uncertainty."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Defender",
+    "en": "Defend"
+   },
+   "desc": {
+    "pt": "Justificar a peça, guardar a versão e abrir a próxima sala.",
+    "en": "Justify the piece, save the version and open the next room."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "As vendas explodiram?",
+   "en": "Did sales explode?"
+  },
+  "cena": {
+   "pt": "Uma loja fictícia quer que um aumento pequeno pareça enorme. O visitante recebe versões com eixo cortado, período escolhido a dedo e valores absolutos sem contexto.",
+   "en": "A fictional shop wants a small increase to look huge. The visitor gets versions with a truncated axis, a cherry-picked period and absolute values with no context."
+  },
+  "acao": {
+   "pt": "Você identifica a pergunta, o período inteiro e a base de comparação, aponta o mecanismo de cada distorção e monta a versão honesta, avisando quando o eixo não começa no zero e por quê.",
+   "en": "You identify the question, the full period and the baseline, point out the mechanism of each distortion and build the honest version, saying when the axis doesn't start at zero and why."
+  },
+  "criterio": {
+   "pt": "Os dados ficam preservados, as distorções são corrigidas, o título é do tamanho da evidência e você diz o que não dá para concluir.",
+   "en": "The data stays intact, the distortions are fixed, the title matches the evidence and you say what can't be concluded."
+  },
+  "transferencia": {
+   "pt": "E se a mesma loja mostrasse só a porcentagem? Quando um número relativo também engana?",
+   "en": "What if the same shop showed only the percentage? When does a relative number mislead too?"
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem está com você na galeria",
+  "en": "Who is with you in the gallery"
+ },
+ "personagens": [
+  {
+   "nome": "Bowerbird",
+   "arte": "p-bowerbird",
+   "cor": "#2449a8",
+   "papel": {
+    "pt": "Guia · pássaro-cetim, curador da exposição",
+    "en": "Guide · satin bowerbird, exhibition curator"
+   },
+   "desc": {
+    "pt": "Na natureza, coleciona objetos azuis e arruma tudo com capricho para impressionar. Aqui, aprendeu que arrumar bonito não basta: a peça tem que dizer a verdade.",
+    "en": "In the wild, he collects blue objects and arranges them with care to impress. Here, he has learned that a pretty arrangement isn't enough: the piece has to tell the truth."
+   }
+  },
+  {
+   "nome": "Pipa",
+   "arte": "p-aprendiz",
+   "cor": "#8a5a2c",
+   "papel": {
+    "pt": "Aprendiz · corruíra-soberba, assistente da galeria",
+    "en": "Apprentice · superb fairywren, gallery assistant"
+   },
+   "desc": {
+    "pt": "Pequena, rápida e de cauda empinada, monta gráficos num piscar de olhos e tira conclusões ainda mais rápido. As pressas dela abrem as missões.",
+    "en": "Small, quick and tail-up, she builds charts in a blink and jumps to conclusions even faster. Her rushing opens the missions."
+   }
+  },
+  {
+   "nome": "Dona Kuka",
+   "arte": "p-mentor",
+   "cor": "#7a4a20",
+   "papel": {
+    "pt": "Mentora · cucaburra, crítica da exposição",
+    "en": "Mentor · kookaburra, exhibition critic"
+   },
+   "desc": {
+    "pt": "Famosa pela risada, só ri depois de olhar com calma. Pergunta sempre: o que esse gráfico faz alguém pensar, e é isso que os dados dizem?",
+    "en": "Famous for her laugh, she only laughs after a careful look. She always asks: what does this chart make someone think, and is that what the data says?"
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "Exposição de evidências",
+   "en": "Evidence exhibition"
+  },
+  "texto": {
+   "pt": "Escolher um tema e uma pergunta, fazer três rascunhos e uma visualização final, anexar dados e fontes e explicar codificação, medida, escala, títulos, acessibilidade e incerteza. A leitura de duas personas testa a peça.",
+   "en": "Pick a topic and a question, make three drafts and one final visualization, attach data and sources and explain encoding, measure, scale, titles, accessibility and uncertainty. Two personas' readings test the piece."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Pergunta",
+    "en": "Question"
+   },
+   "ev": {
+    "pt": "Pergunta e escolha da medida (25%).",
+    "en": "Question and choice of measure (25%)."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Codificação",
+    "en": "Encoding"
+   },
+   "ev": {
+    "pt": "Mapeamento visual e precisão (30%).",
+    "en": "Visual mapping and precision (30%)."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Leitura",
+    "en": "Reading"
+   },
+   "ev": {
+    "pt": "Legibilidade, acessibilidade e narrativa (20%).",
+    "en": "Legibility, accessibility and narrative (20%)."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Crítica",
+    "en": "Critique"
+   },
+   "ev": {
+    "pt": "Crítica, limitações e defesa das decisões (25%).",
+    "en": "Critique, limitations and defence of decisions (25%)."
+   }
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Para o certificado: missões essenciais dos dez mundos e projeto final com pelo menos 75% na rubrica, sem falha crítica de honestidade da evidência. É um certificado de conclusão de curso livre.",
+  "en": "For the certificate: the essential missions of all ten worlds and the final project with at least 75% on the rubric, with no critical evidence-honesty failure. It's a free-course completion certificate."
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 5: a mesa, os objetos, as representações básicas, a comparação de leituras e as rubricas.",
+   "en": "The first slice brings worlds 1 to 5: the table, the objects, basic representations, comparing readings and the rubrics."
+  },
+  "mundos": [
+   "Question",
+   "Evidence",
+   "Eye",
+   "Translate",
+   "Sketch"
+  ]
+ },
+ "principios_titulo": {
+  "pt": "Comunicar com precisão, não enfeitar",
+  "en": "Communicate precisely, don't decorate"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "Mais de uma resposta honesta",
+    "en": "More than one honest answer"
+   },
+   "d": {
+    "pt": "Duas peças diferentes podem tirar nota máxima, se as duas disserem a verdade.",
+    "en": "Two different pieces can both score full marks, if both tell the truth."
+   }
+  },
+  {
+   "t": {
+    "pt": "Enganar só no laboratório",
+    "en": "Misleading only in the lab"
+   },
+   "d": {
+    "pt": "Os gráficos enganosos ficam num laboratório fechado e sempre vêm seguidos do conserto.",
+    "en": "Misleading charts stay in a closed lab and always come with the fix."
+   }
+  },
+  {
+   "t": {
+    "pt": "Errar faz parte",
+    "en": "Mistakes are part of it"
+   },
+   "d": {
+    "pt": "Sem vidas, sem prazo, sem bloqueio permanente. A dica começa com uma pergunta e você tenta de novo.",
+    "en": "No lives, no deadlines, no permanent lockout. Hints start with a question and you try again."
+   }
+  },
+  {
+   "t": {
+    "pt": "Gráfico para todo mundo",
+    "en": "Charts for everyone"
+   },
+   "d": {
+    "pt": "Cor nunca sozinha, descrição em texto de cada peça e tudo operável pelo teclado.",
+    "en": "Colour never alone, a text description of every piece and everything keyboard-operable."
+   }
+  }
+ ]
+}
