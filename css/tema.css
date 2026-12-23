@@ -38,3 +38,24 @@ h1, h2 { font-weight: 400; letter-spacing: -.005em; }
 @keyframes st-flutua { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 @media (prefers-reduced-motion: reduce) { .st-pisca, .st-flutua { animation: none; } }
 .no { box-shadow: 4px 6px 8px rgba(58,36,16,.35); } .placa { border-radius: 3px; border: 0; box-shadow: 6px 9px 14px rgba(58,36,16,.3); background: #fbf7ee; }
+
+/* ---------- Mapa, pergunta e personagens deste curso ---------- */
+/* gráfico de cartões: cada mundo é um cartão da barra */
+.trilha { display: none; } .widget { display: none; }
+.hero-txt { background: #fbf7ee; border-radius: 3px; box-shadow: 7px 10px 16px rgba(58, 36, 16, .38); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.com-lugares .no { width: 190px; height: 170px; background: none; box-shadow: none !important; border: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; } .com-lugares .no .lugar { width: 118px; margin: 0; }
+.com-lugares .no-nome { margin: 0; font: 700 1.2rem/1.2 var(--fonte); padding: 2px 10px; background: none; color: #2c2a33; border-radius: 3px; box-shadow: none; }
+.com-lugares .no-n.no-n { position: absolute; left: 10px; right: auto; top: 8px; width: auto; transform: none; border: 0 !important; outline: 0; height: auto; min-width: 0; font: 700 1.1rem/1.2 var(--fonte); padding: 2px 4px; background: none; color: #2c2a33; border-radius: 0; box-shadow: none; }
+.com-lugares .no[aria-pressed="true"] .no-n { background: none; color: #2c2a33; box-shadow: none; } .com-lugares .no[aria-pressed="true"] .no-nome { background: #2449a8; color: #fff; }
+.atos-rot .ato-rot { background: none; box-shadow: none; border: 0; padding: 0; color: #2c2a33; white-space: nowrap; } .atos-rot .ato-rot b { color: #2c2a33; font: 700 1rem var(--fonte); letter-spacing: 0; } .atos-rot .ato-nome { color: #2c2a33; font: 400 1.6rem/1.1 var(--titulo); }
+/* folha de prova */
+.pg-rodada { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .pg-tela { background: #d9b98c; border: 0; border-radius: 3px; padding: 18px; box-shadow: 6px 9px 14px rgba(58, 36, 16, .3); } .pg-arte { border-radius: 2px; overflow: hidden; box-shadow: 3px 4px 7px rgba(58, 36, 16, .4); }
+.pg-aviso { text-align: left; margin: 0 0 12px; font: 700 1.05rem var(--fonte); color: #2c2a33; } .pg-situacao { font-size: 1.18rem; color: #2c2a33; } .pg-op { border-radius: 4px; background: #fbf7ee; }
+.pg-fala { grid-template-columns: 200px 1fr; } .pg-balao { border-radius: 4px; background: #fbf7ee; } .pg-guia { background: #e9edf6; padding: 12px 10px 0; box-sizing: border-box; border: 8px solid #fbf7ee; box-shadow: 4px 6px 10px rgba(58, 36, 16, .3); } .pg-guia > svg { transform: scaleX(-1); display: block; } .pg-amigo { width: 160px; background: #dfe8d2; border: 8px solid #fbf7ee; padding: 8px; box-sizing: border-box; box-shadow: 4px 6px 10px rgba(58, 36, 16, .3); }
+/* cada bicho na sua folha */
+.palco-arte { display: none; } .p-desc { background: none; }
+.pers li .p-rosto, .pers li:nth-child(1) .p-rosto { width: 100% !important; height: 340px; box-sizing: border-box; margin: 0 0 20px; padding: 70px 40px 34px; border-radius: 3px; border: 0; box-shadow: 6px 9px 14px rgba(58, 36, 16, .35); background: url(../conteudo/arte/folha-1.svg) center / cover; filter: none; animation: none; display: flex; align-items: flex-end; justify-content: center; } .pers li .p-rosto svg { max-height: 100%; }
+.pers li:nth-child(2) .p-rosto { background-image: url(../conteudo/arte/folha-2.svg); } .pers li:nth-child(3) .p-rosto { background-image: url(../conteudo/arte/folha-3.svg); }
+.pers .p-papel { color: #9a460b; background: none; border: 0; box-shadow: none; padding: 0; }
+.placa.placa .guia { background: #e9edf6; border-radius: 3px; } .rodape-guia { background: none; }
+@media (max-width: 880px) { .cena-arte.com-recorte::after { height: 9px; background: linear-gradient(45deg, #f3ece0 50%, transparent 51%) 0 0 / 18px 9px, linear-gradient(-45deg, #f3ece0 50%, transparent 51%) 0 0 / 18px 9px; } .hero-txt.hero-txt { margin-top: 18px; } .com-lugares .no { width: 112px; height: 156px; } .com-lugares .no .lugar { width: 84px; margin-top: 16px; } .com-lugares .no-nome { font-size: 1rem; padding: 2px 6px; } .com-lugares .no-n.no-n { font-size: 1rem; left: 8px; top: 3px; } .atos-rot .ato-rot { width: auto; text-align: left; transform: translate(0, -50%); } .atos-rot .ato-rot b { display: none; } .atos-rot .ato-nome { font-size: 1.4rem; } .pg-rodada { grid-template-columns: minmax(0, 1fr); } .pg-tela { padding: 10px; } .pg-fala { grid-template-columns: 116px 1fr; } .pg-amigo { width: 124px; } }
