@@ -6,7 +6,7 @@
  "slogan": "See it. Show it. Mean it.",
  "num": 38,
  "linha": "Code Fauna Studio",
- "versao_css": 1,
+ "versao_css": 2,
  "esquema": "light",
  "cores": {
   "fundo": "#f3ece0"
@@ -52,14 +52,20 @@
   "linhas": [
    {
     "t": "v1",
-    "rotulo": "ALERTA",
+    "rotulo": {
+     "pt": "ALERTA",
+     "en": "ALERT"
+    },
     "nivel": "alerta",
     "pt": "eixo cortado: +3% parece o dobro",
     "en": "truncated axis: +3% looks double"
    },
    {
     "t": "v1",
-    "rotulo": "ALERTA",
+    "rotulo": {
+     "pt": "ALERTA",
+     "en": "ALERT"
+    },
     "nivel": "alerta",
     "pt": "só os 3 meses bons do ano",
     "en": "only the year's 3 good months"
@@ -471,9 +477,10 @@
     "en": "Question"
    },
    "ev": {
-    "pt": "Pergunta e escolha da medida (25%).",
-    "en": "Question and choice of measure (25%)."
-   }
+    "pt": "Pergunta e escolha da medida.",
+    "en": "Question and choice of measure."
+   },
+   "peso": 25
   },
   {
    "nome": {
@@ -481,9 +488,10 @@
     "en": "Encoding"
    },
    "ev": {
-    "pt": "Mapeamento visual e precisão (30%).",
-    "en": "Visual mapping and precision (30%)."
-   }
+    "pt": "Mapeamento visual e precisão.",
+    "en": "Visual mapping and precision."
+   },
+   "peso": 30
   },
   {
    "nome": {
@@ -491,9 +499,10 @@
     "en": "Reading"
    },
    "ev": {
-    "pt": "Legibilidade, acessibilidade e narrativa (20%).",
-    "en": "Legibility, accessibility and narrative (20%)."
-   }
+    "pt": "Legibilidade, acessibilidade e narrativa.",
+    "en": "Legibility, accessibility and narrative."
+   },
+   "peso": 20
   },
   {
    "nome": {
@@ -501,9 +510,10 @@
     "en": "Critique"
    },
    "ev": {
-    "pt": "Crítica, limitações e defesa das decisões (25%).",
-    "en": "Critique, limitations and defence of decisions (25%)."
-   }
+    "pt": "Crítica, limitações e defesa das decisões.",
+    "en": "Critique, limitations and defence of decisions."
+   },
+   "peso": 25
   }
  ],
  "rubrica_nota": {
@@ -568,5 +578,14 @@
     "en": "Colour never alone, a text description of every piece and everything keyboard-operable."
    }
   }
- ]
+ ],
+ "enquanto": {
+  "slug": "finch-stat",
+  "nome": "Finch.stat",
+  "texto": {
+   "pt": "O Finch.stat já está no ar e é gratuito: estatística para ler dados com cuidado.",
+   "en": "Finch.stat is already live and free: statistics for reading data with care."
+  }
+ },
+ "nivel": "Iniciante"
 }
