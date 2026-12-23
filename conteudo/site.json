@@ -6,7 +6,7 @@
  "slogan": "See it. Show it. Mean it.",
  "num": 38,
  "linha": "Code Fauna Studio",
- "versao_css": 2,
+ "versao_css": 3,
  "esquema": "light",
  "cores": {
   "fundo": "#f3ece0"
@@ -109,12 +109,16 @@
  },
  "jornada": {
   "titulo": {
-   "pt": "Quatro atos, da pergunta à exposição",
-   "en": "Four acts, from the question to the exhibition"
+   "pt": "Este mapa é um gráfico: quatro barras, um cartão por mundo",
+   "en": "This map is a chart: four bars, one card per world"
   },
   "texto": {
-   "pt": "Uma galeria de dez salas. Cada visitante atendido acende uma sala; leitura errada vira rascunho para refazer. Dá para rever qualquer missão.",
-   "en": "A gallery of ten rooms. Each visitor served lights up a room; a wrong reading becomes a draft to redo. You can revisit any mission."
+   "pt": "A régua começa no zero, e a altura de cada barra é o número de mundos do ato. Leitura errada vira rascunho para refazer, e dá para rever qualquer missão.",
+   "en": "The ruler starts at zero, and the height of each bar is the number of worlds in the act. A wrong reading becomes a draft to redo, and you can revisit any mission."
+  },
+  "toque": {
+   "pt": "Toque num cartão",
+   "en": "Tap a card"
   }
  },
  "atos": [
@@ -176,7 +180,8 @@
    "sabe": {
     "pt": "Propor um gráfico que serve a uma decisão, não só mostra números.",
     "en": "Propose a chart that serves a decision, not just shows numbers."
-   }
+   },
+   "nome_pt": "Pergunta"
   },
   {
    "n": 2,
@@ -194,7 +199,8 @@
    "sabe": {
     "pt": "Escolher medida e recorte e dizer o que ficou de fora.",
     "en": "Pick the measure and slice and say what was left out."
-   }
+   },
+   "nome_pt": "Evidência"
   },
   {
    "n": 3,
@@ -212,7 +218,8 @@
    "sabe": {
     "pt": "Usar a codificação que tem a precisão que a pergunta pede.",
     "en": "Use the encoding with the precision the question needs."
-   }
+   },
+   "nome_pt": "Olho"
   },
   {
    "n": 4,
@@ -230,7 +237,8 @@
    "sabe": {
     "pt": "Deixar clara a relação entre o dado e o atributo visual.",
     "en": "Make the link between data and visual attribute clear."
-   }
+   },
+   "nome_pt": "Tradução"
   },
   {
    "n": 5,
@@ -248,7 +256,8 @@
    "sabe": {
     "pt": "Justificar a escolha comparando legibilidade e propósito.",
     "en": "Justify the choice by comparing legibility and purpose."
-   }
+   },
+   "nome_pt": "Rascunho"
   },
   {
    "n": 6,
@@ -266,7 +275,8 @@
    "sabe": {
     "pt": "Ligar a forma à pergunta e evitar complexidade gratuita.",
     "en": "Tie form to question and avoid needless complexity."
-   }
+   },
+   "nome_pt": "Além"
   },
   {
    "n": 7,
@@ -284,7 +294,8 @@
    "sabe": {
     "pt": "Destacar de propósito, com mensagem e escalas transparentes.",
     "en": "Emphasize on purpose, with a transparent message and scales."
-   }
+   },
+   "nome_pt": "Foco"
   },
   {
    "n": 8,
@@ -302,7 +313,8 @@
    "sabe": {
     "pt": "Detectar o efeito enganoso e explicar por que está errado.",
     "en": "Spot the misleading effect and explain why it's wrong."
-   }
+   },
+   "nome_pt": "Mentira"
   },
   {
    "n": 9,
@@ -320,7 +332,8 @@
    "sabe": {
     "pt": "Corrigir com transparência e deixar a incerteza à vista.",
     "en": "Correct transparently and keep uncertainty visible."
-   }
+   },
+   "nome_pt": "Verdade"
   },
   {
    "n": 10,
@@ -338,7 +351,8 @@
    "sabe": {
     "pt": "Entregar visualização, rascunhos, fonte, justificativa e crítica.",
     "en": "Deliver the visualization, drafts, source, rationale and critique."
-   }
+   },
+   "nome_pt": "Exposição"
   }
  ],
  "ciclo": [
@@ -587,5 +601,206 @@
    "en": "Finch.stat is already live and free: statistics for reading data with care."
   }
  },
- "nivel": "Iniciante"
+ "nivel": "Iniciante",
+ "slogan_par": {
+  "pt": "Veja. Mostre. Diga a verdade.",
+  "en": "See it. Show it. Mean it."
+ },
+ "pergunta": {
+  "tipo": "rodadas",
+  "amigo": "p-mentor",
+  "nome_rodada": {
+   "pt": "Gráfico",
+   "en": "Chart"
+  },
+  "aviso": {
+   "pt": "Loja e números inventados",
+   "en": "Made-up shop and numbers"
+  },
+  "convite": {
+   "pt": "Uma loja quer pendurar este gráfico na vitrine: “Vendas explodem!”. A Pipa adorou. Descubra se é verdade antes de ele ir para a exposição.",
+   "en": "A shop wants this chart in its window: “Sales explode!”. Pipa loved it. Find out whether it is true before it joins the exhibition."
+  },
+  "comeco": {
+   "pt": "Bonito ele é. Mas o que ele faz você pensar?",
+   "en": "It sure is pretty. But what does it make you think?"
+  },
+  "certo": {
+   "pt": "Boa! Olhe o gráfico mudar.",
+   "en": "Nice! Watch the chart change."
+  },
+  "acabou": {
+   "pt": "Agora sim: bonito e verdadeiro.",
+   "en": "There we go: pretty and true."
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e olhe de novo.",
+   "en": "Not yet. Read why and look again."
+  },
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "A barra de dezembro tem sete vezes a altura da de novembro.",
+     "en": "December's bar is seven times as tall as November's."
+    },
+    "situacao_fim": {
+     "pt": "Com a régua no zero, 96 e 102 ficam quase do mesmo tamanho. É isso que os números dizem.",
+     "en": "With the ruler at zero, 96 and 102 look almost the same. That is what the numbers say."
+    },
+    "pergunta": {
+     "pt": "Por que dezembro parece gigante?",
+     "en": "Why does December look huge?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque a loja vendeu sete vezes mais",
+       "en": "Because the shop sold seven times more"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Leia os números em cima das barras: 96 e 102.",
+       "en": "Read the numbers on the bars: 96 and 102."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o eixo começa em 95, não no zero",
+       "en": "Because the axis starts at 95, not zero"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Barra se lê pelo comprimento, e cortaram quase tudo.",
+       "en": "That's it. We read bars by length, and almost all of it was cut off."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque a barra é azul",
+       "en": "Because the bar is blue"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "A cor chama o olho, mas não aumenta a barra. Olhe os números do lado.",
+       "en": "Colour draws the eye, but it does not make the bar taller. Look at the numbers on the side."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "A loja trocou as barras por uma linha que só sobe.",
+     "en": "The shop swapped the bars for a line that only goes up."
+    },
+    "situacao_fim": {
+     "pt": "Em janeiro a loja já tinha vendido 101. Dezembro foi bom, não uma explosão.",
+     "en": "The shop had already sold 101 in January. December was good, not an explosion."
+    },
+    "pergunta": {
+     "pt": "O que falta para julgar?",
+     "en": "What is missing to judge it?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O resto do ano",
+       "en": "The rest of the year"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Três meses escolhidos a dedo contam a história que alguém quer.",
+       "en": "That's it. Three hand-picked months tell the story someone wants."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uma linha mais grossa",
+       "en": "A thicker line"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Fica mais forte, não mais verdadeira. Tente outra vez.",
+       "en": "It gets bolder, not truer. Try again."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mais cores",
+       "en": "More colours"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Cor sem motivo só distrai. Tente outra vez.",
+       "en": "Colour without a reason only distracts. Try again."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "O gráfico está honesto. Falta trocar o título “Vendas explodem!”.",
+     "en": "The chart is honest now. The title “Sales explode!” still has to go."
+    },
+    "situacao_fim": {
+     "pt": "O título diz o que os dados mostram, e nada além disso.",
+     "en": "The title says what the data shows, and nothing more."
+    },
+    "pergunta": {
+     "pt": "Qual título os dados sustentam?",
+     "en": "Which title does the data support?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Clientes amam a loja nova",
+       "en": "Customers love the new shop"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Os dados mostram quanto vendeu, não por quê. Tente outro.",
+       "en": "The data shows how much was sold, not why. Try another."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Vendas não param de crescer",
+       "en": "Sales keep on growing"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "O ano teve subidas e descidas. Tente outro.",
+       "en": "The year had ups and downs. Try another."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Vendas sobem 6% de novembro a dezembro",
+       "en": "Sales rise 6% from November to December"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Diz quanto subiu e quando, sem prometer mais.",
+       "en": "That's it. It says how much and when, and promises nothing else."
+      }
+     }
+    ]
+   }
+  ],
+  "fim": {
+   "titulo": {
+    "pt": "Pode ir para a parede",
+    "en": "Ready for the wall"
+   },
+   "texto": {
+    "pt": "Você devolveu o zero ao eixo, mostrou o ano inteiro e deu ao gráfico um título do tamanho da prova. E se a loja mostrasse só “+6%”, sem dizer de quanto? A Dona Kuka perguntaria.",
+    "en": "You gave the axis its zero back, showed the whole year and wrote a title the size of the evidence. And if the shop showed only “+6%”, without saying of what? Dona Kuka would ask."
+   }
+  }
+ }
 }
