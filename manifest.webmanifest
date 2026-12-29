@@ -4,13 +4,20 @@
   "start_url": "/bowerbird-viz/",
   "scope": "/bowerbird-viz/",
   "display": "standalone",
-  "background_color": "#f3ece0",
-  "theme_color": "#f3ece0",
+  "background_color": "#c9a67b",
+  "theme_color": "#1c3580",
   "icons": [
     {
-      "src": "img/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
-  ]
+  ],
+  "description": "Curso grátis de visualização de dados, sem programar.",
+  "lang": "pt-BR"
 }
