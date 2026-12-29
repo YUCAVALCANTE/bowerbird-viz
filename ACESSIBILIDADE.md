@@ -1,11 +1,25 @@
-# Acessibilidade · site da ementa do Bowerbird.viz
+# Acessibilidade · Bowerbird.viz
 
-Meta: WCAG 2.2 nível AA.
+Meta: WCAG 2.2 nível AA no jogo, na ementa, nas aulas e na página 404. Este documento conta o que foi conferido e o que falta. **Não é uma declaração de conformidade.**
 
-- Teste automático (`testes/acessibilidade.mjs`, roda no CI): axe-core com as regras WCAG 2.0, 2.1 e 2.2 A/AA e boas práticas, em português e inglês, no computador (1280 px), no celular (390 px) e em 320 px, com e sem animação, e com todos os mundos da ementa abertos. Também confere rolagem lateral e alvos de toque de pelo menos 24 px.
-- Todo o conteúdo está no HTML antes do JavaScript; o script só troca o idioma, anima o painel e filtra a ementa.
-- Botão de pausar animações no topo (fica guardado no navegador) e respeito a "reduzir movimento" do sistema.
-- Ementa em `<details>`/`<summary>`: abre com teclado e leitor de tela sem script.
-- O mascote tem descrição em texto; a arte decorativa fica escondida dos leitores de tela.
-- Nenhuma informação depende só de cor: status e alertas têm texto.
-- Testes com pessoas e tecnologias assistivas ainda são necessários antes de declarar conformidade total.
+## Conferido em 29/12/2026
+
+- **Teste automático** (`testes/acessibilidade.mjs`, em todo pull request): axe-core com as regras WCAG 2.0 a 2.2, A e AA, mais boas práticas, em computador (1280 × 900), iPhone 13 emulado e 320 px, em português (com movimento reduzido) e inglês. Passa por início, mundo, caderno, selos, mesa livre, o pássaro de verdade, fontes, certificado, revisão, projeto, cada tipo de pergunta e os seis tipos de bancada, antes de responder, com aviso e com acerto. Resultado: zero problemas.
+- O mesmo teste reprova rolagem lateral e alvo de toque menor que 24 × 24 px.
+- **Jogo inteiro** (`testes/jogo.mjs`): as 30 missões, o projeto nos três temas, a mesa livre e a falha de rede com "Tentar de novo".
+
+## O que o jogo faz
+
+- Tudo funciona por teclado; nada exige arrastar. A ordem se muda com botões Subir e Descer.
+- Toda peça tem descrição em texto, e as de números trazem os mesmos dados em tabela. Cor nunca vem sozinha: há rótulo, posição ou risco.
+- Acerto, erro e meta cumprida têm símbolo e texto, além da cor.
+- Texto maior, mais contraste, animações e sons nos ajustes. "Reduzir movimento" do sistema é respeitado.
+- Sem tempo, ranking ou perda por ficar dias sem jogar.
+- O texto das aulas funciona sem JavaScript; as peças desenhadas dependem dele.
+
+## Falta
+
+- Testar com leitores de tela de verdade (NVDA, VoiceOver e TalkBack).
+- Testar com pessoas do público e em celulares reais, com zoom de 200%.
+
+Encontrou uma barreira? Abra uma issue contando o aparelho, o navegador e a tela.
