@@ -105,3 +105,7 @@
 @media (max-width: 700px) { .peca-m[data-mundo="2"] .no-mapa, .peca-m[data-mundo="4"] .no-mapa, .peca-m[data-mundo="6"] .no-mapa, .peca-m[data-mundo="8"] .no-mapa, .peca-m[data-mundo="10"] .no-mapa { right: auto; left: -34%; } }
 .bn-liga .estado { display: block; }
 .tab-papel thead th:not(:first-child) { min-width: 3rem; overflow-wrap: normal; word-break: normal; }
+
+/* janela de entrar: ícone do tamanho do texto */
+.marca-prov { width: 22px; height: 22px; flex: none; }
+.provedores .btn { display: flex; align-items: center; justify-content: center; gap: .7rem; width: 100%; }
