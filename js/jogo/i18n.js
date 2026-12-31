@@ -63,7 +63,7 @@ const T = {
     rodape: 'Bowerbird.viz faz parte da Code Fauna. Gratuito e de código aberto. Os visitantes, as lojas e os números sem fonte são inventados.', privacidade: 'Privacidade', termosUso: 'Termos de uso', ementa: 'Ementa', codigo: 'Código no GitHub',
     erroCarregar: 'O jogo não terminou de baixar. Pode ter sido a internet.', semArmazenamento: 'Este navegador não deixa guardar o progresso. Dá para jogar, mas ele some ao fechar.',
     oficina: 'Mesa livre', oficinaTx: 'Monte uma peça com os seus dados', regras: 'Fontes e datas', passaro: 'O pássaro de verdade', quemBower: 'Bowerbird', quemPipa: 'Pipa', quemKuka: 'Dona Kuka',
-    nivelNome1: 'Catador de botões', nivelNome2: 'Leitor de réguas', nivelNome3: 'Olho atento', nivelNome4: 'Montador de peças', nivelNome5: 'Editor de barbante', nivelNome6: 'Caça-truques', nivelNome7: 'Curadoria da exposição',
+    nivelNome1: 'Catador de botões', nivelNome2: 'Leitor de réguas', nivelNome3: 'Olho atento', nivelNome4: 'Montador de peças', nivelNome5: 'Editor de barbante', nivelNome6: 'Caça-truques', nivelNome7: 'Curadoria da exposição', nivelNome8: 'Olho de vitrine', nivelNome9: 'Guia da galeria', nivelNome10: 'Lenda do caramanchão',
   },
   en: {
     tentarDeNovo: 'Try again',
@@ -93,7 +93,7 @@ const T = {
     rodape: 'Bowerbird.viz is part of Code Fauna. Free and open source. Visitors, shops and any number without a source are made up.', privacidade: 'Privacy', termosUso: 'Terms of use', ementa: 'Syllabus', codigo: 'Code on GitHub',
     erroCarregar: 'The game didn\'t finish downloading. It may have been the connection.', semArmazenamento: 'This browser won\'t let us save progress. You can play, but it is lost when you close it.',
     oficina: 'Free table', oficinaTx: 'Build a piece with your own data', regras: 'Sources and dates', passaro: 'The real bird', quemBower: 'Bowerbird', quemPipa: 'Pipa', quemKuka: 'Dona Kuka',
-    nivelNome1: 'Button picker', nivelNome2: 'Ruler reader', nivelNome3: 'Careful eye', nivelNome4: 'Piece builder', nivelNome5: 'String editor', nivelNome6: 'Trick spotter', nivelNome7: 'Exhibition curator',
+    nivelNome1: 'Button picker', nivelNome2: 'Ruler reader', nivelNome3: 'Careful eye', nivelNome4: 'Piece builder', nivelNome5: 'String editor', nivelNome6: 'Trick spotter', nivelNome7: 'Exhibition curator', nivelNome8: 'Eye for display', nivelNome9: 'Gallery guide', nivelNome10: 'Bower legend',
   },
 };
 
