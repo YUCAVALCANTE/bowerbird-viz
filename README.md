@@ -37,7 +37,7 @@ HTML, CSS e JavaScript puros, sem etapa de build. O conteúdo é escrito em Pyth
 | `js/jogo/leituras.js` | o que cada peça mostra e o que alguém leria nela, em funções puras |
 | `js/jogo/pecas.js` | o desenho das peças em SVG, com os objetos da mesa |
 | `js/jogo/fontes.js` | fontes e data de conferência |
-| `supabase/esquema.sql` | tabela do progresso para quem usa a conta opcional |
+| `supabase/esquema.sql` | tabela do progresso para quem usa a conta |
 
 ## Testes
 
