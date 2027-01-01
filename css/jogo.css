@@ -121,3 +121,11 @@
 /* o Bowerbird vai de um mundo para o outro no mapa; clicar no bicho faz ele falar */
 .bower-vivo, .no-mapa { cursor: pointer; }
 .no-mapa .bicho { display: block; width: 100%; height: auto; } .peca-m:has(.marco-anda) { z-index: 3; }
+
+/* conquista nova: o disco de feltro é largado no lugar e ajeitado, como o pássaro faz com a coleção; uma vez só */
+.novas li > :first-child { animation: feltro-ajeita 1.15s ease-in-out 0.35s both; }
+.novas li:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.novas li:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes feltro-ajeita { 0% { opacity: 0; transform: translateY(-38px) rotate(20deg); } 36% { opacity: 1; transform: translate(9px, 0) rotate(13deg); } 52% { transform: translate(9px, 0) rotate(13deg); } 68% { transform: translate(-3px, 0) rotate(-5deg); } 82% { transform: translate(-3px, 0) rotate(-5deg); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .novas li > :first-child { animation: none; } }
+.sem-movimento .novas li > :first-child { animation: none; }
