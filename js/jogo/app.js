@@ -1,5 +1,6 @@
 // Bowerbird.viz: abertura do jogo, rotas e telas (a mesa da exposição, uma montagem por mundo, caderno, selos).
 // Rotas: #/  #/mundo/N  #/missao/ID  #/revisao  #/diagnostico[/N]  #/projeto  #/diario  #/conquistas  #/certificado  #/oficina  #/passaro  #/regras
+import { aindaFechada } from './cuidados.js';
 import { t, tx, L, getLang, setLang, idiomaInicial, nomeMundo } from './i18n.js';
 import { h, rico, fala, anunciar, limpar, rodape, mundo as sala, bicho, s, cliqueSeparado } from './ui.js';
 import * as E from './estado.js';
@@ -139,7 +140,7 @@ function prateleira() {
 // ---------- um mundo: a montagem e as três missões ----------
 function telaMundo(n) {
   const m = C.mundos[n - 1];
-  if (!m || !mundoLiberado(C, m)) { location.hash = '#/'; return; }
+  if (!m || !mundoLiberado(C, m)) { if (m) aindaFechada(); location.replace('#/'); return; }
   const pronto = feitasNoMundo(m) === m.missoes.length;
   limpar(raiz).append(h('div', { class: 'pagina larga' }, h('a', { class: 'voltar', href: '#/' }, '‹ ', t('voltarEstante')),
     h('article', { class: 'papel mundo' }, h('div', { class: 'mundo-topo' }, h('figure', { class: 'mundo-fig', 'aria-hidden': 'true' }, sala(m.numero, pronto ? 'pronto' : 'aberto'), bicho(C.missoes[m.missoes[m.missoes.length - 1]].quem, '', pronto ? 'feliz' : 'normal')),
